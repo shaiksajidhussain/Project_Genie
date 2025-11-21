@@ -39,6 +39,17 @@
   }
 }
 
+@keyframes borderGlow {
+  0%, 100% {
+    opacity: 0.5;
+    box-shadow: 0 0 5px currentColor;
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 20px currentColor, 0 0 30px currentColor;
+  }
+}
+
 .animate-blob {
   animation: blob 7s infinite;
 }

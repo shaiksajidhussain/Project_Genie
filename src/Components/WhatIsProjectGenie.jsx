@@ -87,7 +87,7 @@ const WhatIsProjectGenie = () => {
                   <div className="text-4xl mb-4">{card.icon}</div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3">{card.title}</h3>
-                    <p className="text-gray-700 dark:text-gray-300">{card.description}</p>
+                    <p className="text-gray-700 dark:text-gray-300 text-sm">{card.description}</p>
                   </div>
                 </div>
               </ParticleCard>
